@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dołącz na Krwiasto.aternos.me!</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background-color: #1e1e1e;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 24px rgba(255, 0, 0, 0.2);
+            text-align: center;
+            max-width: 450px;
+            width: 90%;
+            border: 1px solid #ff3333;
+        }
+        h1 {
+            color: #ff3333;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        p.subtitle {
+            color: #aaaaaa;
+            margin-top: 0;
+            font-size: 1.1rem;
+        }
+        .info-box {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        .info-item {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+        .info-item strong {
+            color: #ff6666;
+        }
+        .ip-box {
+            background-color: #333;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: monospace;
+            font-size: 1.2rem;
+            color: #fff;
+            border: 1px dashed #ff3333;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .ip-box:hover {
+            background-color: #444;
+        }
+        .features {
+            margin-top: 20px;
+            font-size: 0.95rem;
+            color: #cccccc;
+            line-height: 1.6;
+        }
+        .footer {
+            margin-top: 25px;
+            font-size: 0.8rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>KRWIASTO</h1>
+    <p class="subtitle">Prawdziwy i czysty Survival!</p>
+    
+    <div class="info-box">
+        <div class="info-item"><strong>Wersja:</strong> 26.2</div>
+        <div class="info-item"><strong>Tryb gry:</strong> Survival</div>
+        <div class="info-item"><strong>Twórca:</strong> krajek98yt</div>
+    </div>
+
+    <p>Kliknij poniżej, aby skopiować IP i wbić do gry:</p>
+    <div class="ip-box" onclick="copyIP()">krwiasto.aternos.me</div>
+
+    <div class="features">
+        <h3>Co znajdziesz na serwerze?</h3>
+        • Klasyczna rozgrywka nastawiona na przetrwanie<br>
+        • Czysty survival bez zbędnych modyfikacji i ułatwień<br>
+        • Świetne miejsce do wspólnej gry ze znajomymi
+    </div>
+
+    <div class="footer">
+        Strona stworzona dla serwera Krwiasto przez krajek98yt
+    </div>
+</div>
+
+<script>
+function copyIP() {
+    const ipText = "krwiasto.aternos.me";
+    navigator.clipboard.writeText(ipText).then(() => {
+        alert("Skopiowano IP serwera: " + ipText + " - możesz teraz wkleić je w Minecraft!");
+    }).catch(err => {
+        console.error("Nie udało się skopiować: ", err);
+    });
+}
+</script>
+
+</body>
+</html>
